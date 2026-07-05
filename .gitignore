@@ -1,6 +1,10 @@
-dist/
 node_modules/
-.env
-.env.*
-!.env.example
+.vercel
+supabase/.temp/
+src/.assembled-check.js
+scripts/.coders-bridge-secret
+.collective-exports/
+
+# Local test artifacts
+test-*.log
 *.log
