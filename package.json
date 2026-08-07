@@ -1,7 +1,7 @@
 {
   "name": "astranov",
   "version": "1.0.0",
-  "description": "",
+  "description": "An independent, globe-first Astranov interface.",
   "main": "sw.js",
   "scripts": {
     "test": "node scripts/user-scenarios.mjs",
@@ -14,16 +14,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/notisastranov/astranov.eu.git"
+    "url": "git+https://github.com/notisastranov/chatgpt.astranov.eu.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/notisastranov/astranov.eu/issues"
+    "url": "https://github.com/notisastranov/chatgpt.astranov.eu/issues"
   },
-  "homepage": "https://github.com/notisastranov/astranov.eu#readme",
+  "homepage": "https://github.com/notisastranov/chatgpt.astranov.eu#readme",
   "devDependencies": {
     "playwright": "^1.61.1"
   }
